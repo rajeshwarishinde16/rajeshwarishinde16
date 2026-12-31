@@ -60,10 +60,10 @@ A Netflix-inspired full-stack watch-party application where users can create wat
 ### 🤝 Let's Connect
 
 <p align="left">
-<a href="YOUR_LINKEDIN_URL">
+<a href="https://www.linkedin.com/in/rajeshwari-shinde-91111a302/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
 </a>
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto:shinderajeshwari439@gmail.com">
 <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 </p>
