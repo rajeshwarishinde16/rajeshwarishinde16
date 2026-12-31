@@ -1,46 +1,45 @@
-# 👋 Hey there, I'm Shind!
+# 👋 Hey there, I'm Rajeshwari Shinde!
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&width=650&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+React.js+%7C+MySQL;Building+Scalable+Web+Applications;Always+Learning+%26+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=24\&pause=1000\&color=36BCF7\&width=650\&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+React.js+%7C+MySQL;Building+Scalable+Web+Applications;Always+Learning+%26+Building)!" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&width=650&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+React.js+%7C+PostgreSQL;Building+Scalable+Web+Applications;Always+Learning+%26+Building" alt="Typing SVG" />
 
 ### 🚀 About Me
 
-I'm a passionate **Java Full Stack Developer** focused on building modern, responsive and scalable web applications.
+I'm a Java Full Stack Developer focused on building modern, responsive and scalable web applications.
 
-- 💻 Developing full-stack applications using Java and React.
-- ⚙️ Building backend services and RESTful APIs with Spring Boot.
-- 🎨 Creating interactive user interfaces with React.js.
-- 🗄️ Working with relational databases and application data.
-- 🔧 Using Git and GitHub for version control and collaboration.
-- 🚀 Currently building **Netflix Watch Spaces**.
-- 📚 Continuously exploring new technologies and improving my development skills.
+- 💻 Developing full-stack applications using Java and React
+- ⚙️ Building secure backend services and RESTful APIs with Spring Boot
+- 🔐 Implementing authentication with Spring Security and JWT
+- 🎨 Creating interactive user interfaces with React.js
+- 🗄️ Working with PostgreSQL, JPA/Hibernate and Flyway migrations
+- 🔧 Using Git and GitHub for version control and collaboration
+- 🚀 Currently building **Netflix Watch Spaces**
+- 📚 Continuously exploring new technologies and improving my development skills
 
 ---
 
 ### 💻 Tech Stack & Tools
 
-**Languages**
+**Languages & Frontend**
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=java,js,html,css](https://skillicons.dev/icons?i=java,js,html,css)" />
-\</p>
+<p>
+<img src="https://skillicons.dev/icons?i=java,js,react,html,css" />
+</p>
 
-**Frontend Development**
+**Backend & Database**
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=react,html,css](https://skillicons.dev/icons?i=react,html,css)" />
-\</p>
+<p>
+<img src="https://skillicons.dev/icons?i=spring,postgres" />
+</p>
 
-**Backend Development**
+- Spring Boot, Spring Security, Spring Data JPA
+- JWT Authentication, REST APIs
+- Hibernate, Flyway
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=spring,java](https://skillicons.dev/icons?i=spring,java)" />
-\</p>
+**Tools**
 
-**Database & Developer Tools**
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=mysql,git,github,vscode,idea](https://skillicons.dev/icons?i=mysql,git,github,vscode,idea)" />
-\</p>
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,postman" />
+</p>
 
 ---
 
@@ -48,38 +47,33 @@ I'm a passionate **Java Full Stack Developer** focused on building modern, respo
 
 #### 🎬 Netflix Watch Spaces
 
-A Netflix-inspired full-stack web application.
+A Netflix-inspired full-stack watch-party application where users can create watch spaces and watch together.
 
-- Building a responsive frontend using React.js.
-- Developing backend functionality using Java and Spring Boot.
-- Integrating frontend and backend through REST APIs.
-- Working with Git and GitHub for source code management.
-
----
-
-### 📊 GitHub Analytics
-
-\<p align="center">
-\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
-\<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
-
-\<p align="center">
-\<img width="95%" src="[https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME\&theme=tokyonight\&hide_border=true)" />
-\</p>
+- 🔐 Secure authentication with JWT access and refresh tokens
+- ⚙️ Backend REST APIs using Java and Spring Boot
+- 🗄️ PostgreSQL database with JPA/Hibernate and Flyway migrations
+- 🎨 Responsive frontend using React.js
+- 🔗 Frontend and backend integration through REST APIs
 
 ---
 
 ### 🤝 Let's Connect
 
-\<p align="left"> \<a href="YOUR_LINKEDIN_URL"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" /> \</a> \<a href="mailto\:YOUR_EMAIL"> \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a> \</p>
+<p align="left">
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+</a>
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+</p>
 
 ---
 
-\<p align="center">
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:8A2BE2&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:36BCF7,100:8A2BE2\&height=100\&section=footer)" />
-\</p>
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:8A2BE2&height=100&section=footer" />
+</p>
 
-\<p align="center">
-⭐ \<b>Thanks for visiting my profile!\</b> Let's build something amazing together.
-\</p>
+<p align="center">
+⭐ <b>Thanks for visiting my profile!</b> Let's build something amazing together.
+</p>
