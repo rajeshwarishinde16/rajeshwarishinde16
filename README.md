@@ -10,7 +10,7 @@ I'm a Java Full Stack Developer focused on building modern, responsive and scala
 - ⚙️ Building secure backend services and RESTful APIs with Spring Boot
 - 🔐 Implementing authentication with Spring Security and JWT
 - 🎨 Creating interactive user interfaces with React.js
-- 🗄️ Working with PostgreSQL, JPA/Hibernate and Flyway migrations
+- 🗄️ Working with PostgreSQL, MySQL, MongoDB, JPA/Hibernate and Flyway migrations
 - 🔧 Using Git and GitHub for version control and collaboration
 - 🚀 Currently building **Netflix Watch Spaces**
 - 📚 Continuously exploring new technologies and improving my development skills
@@ -28,12 +28,13 @@ I'm a Java Full Stack Developer focused on building modern, responsive and scala
 **Backend & Database**
 
 <p>
-<img src="https://skillicons.dev/icons?i=spring,postgres" />
+<img src="https://skillicons.dev/icons?i=spring,postgres,mysql,mongodb" />
 </p>
 
 - Spring Boot, Spring Security, Spring Data JPA
 - JWT Authentication, REST APIs
 - Hibernate, Flyway
+- MySQL, PostgreSQL, MongoDB
 
 **Tools**
 
